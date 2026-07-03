@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LIVIN J | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#312e81,#6d28d9);
+    background-size:400% 400%;
+    animation:bg 10s ease infinite;
+    color:white;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(0,0,0,.3);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#00e5ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#00e5ff;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.home{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.left{
+    flex:1;
+}
+
+.left h1{
+    font-size:60px;
+}
+
+.left span{
+    color:#00e5ff;
+}
+
+.left h2{
+    color:#c084fc;
+    margin:15px 0;
+}
+
+.left p{
+    max-width:500px;
+    line-height:30px;
+    margin-bottom:30px;
+}
+
+.right{
+    flex:1;
+    text-align:center;
+}
+
+.profile{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid cyan;
+    box-shadow:0 0 40px cyan;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    margin:10px;
+    border-radius:30px;
+    background:#00e5ff;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px cyan;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:30px;
+    margin-top:30px;
+    box-shadow:0 0 20px rgba(0,255,255,.2);
+}
+
+.card h2{
+    color:#00e5ff;
+    margin-bottom:20px;
+}
+
+.card p,
+.card li{
+    line-height:35px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:rgba(0,0,0,.5);
+    margin-top:50px;
+}
+
+@media(max-width:900px){
+
+.home{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.left p{
+margin:auto;
+margin-bottom:20px;
+}
+
+.profile{
+width:250px;
+height:250px;
+margin-bottom:30px;
+}
+
+nav{
+padding:15px;
+flex-direction:column;
+}
+
+nav ul{
+margin-top:10px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>LIVIN J</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="home" id="home">
+
+<div class="left">
+
+<h1>Hello, I'm <span>LIVIN J</span></h1>
+
+<h2>B.Tech IT Student</h2>
+
+<p>
+I am a passionate student interested in Python Programming,
+Full Stack Development and Web Design.
+I enjoy learning new technologies and building creative projects.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+<a href="https://github.com/livin251226" target="_blank" class="btn">GitHub</a>
+
+</div>
+
+<div class="right">
+
+<img src="Livin image.png" alt="Profile Photo" class="profile">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="card">
+
+<h2>About Me</h2>
+
+<p>
+<b>Name:</b> LIVIN J<br>
+<b>Role:</b> Student<br>
+<b>Location:</b> Karaikudi, Tamil Nadu<br>
+<b>Email:</b> 720724110056@hicet.ac.in
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<div class="card">
+
+<h2>Education</h2>
+
+<p>
+
+B.Tech Information Technology<br>
+
+Hindusthan College of Engineering and Technology (HICET)<br>
+
+Coimbatore<br>
+
+Expected Graduation : 2028
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<div class="card">
+
+<h2>Skills</h2>
+
+<ul>
+
+<li>Python</li>
+
+<li>Java</li>
+
+<li>HTML</li>
+
+<li>CSS</li>
+
+<li>JavaScript</li>
+
+<li>Full Stack Development</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="card">
+
+<h2>Contact</h2>
+
+<p>📧 <a href="mailto:720724110056@hicet.ac.in" style="color:white;">720724110056@hicet.ac.in</a></p>
+
+<br>
+
+<p>💻 <a href="https://github.com/livin251226" target="_blank" style="color:white;">GitHub Profile</a></p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 LIVIN J | Portfolio
+
+</footer>
+
+</body>
+</html>
